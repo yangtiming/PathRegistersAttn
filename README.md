@@ -9,7 +9,7 @@ Alan Yuille<sup>1</sup>, Aaron M. Gruver<sup>4</sup>, Eric D. Hsi<sup>2</sup>, F
 <sup>4</sup>Eli Lilly and Company &nbsp;
 <sup>*</sup>Co-corresponding authors
 
-[[Paper (arXiv)]](https://arxiv.org/abs/XXXX.XXXXX)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.19635-b31b1b.svg?logo=arxiv)](https://arxiv.org/pdf/2612.19635)
 
 <p align="center"><img src="assets/teaser.png" width="95%"></p>
 
