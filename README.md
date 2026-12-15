@@ -42,7 +42,8 @@ Requirements: `torch`, `timm`, `transformers`, and access to the model weights o
 @article{yang2026registers,
   title   = {Registers Are More Valuable Than You Think: Out-of-Distribution Robustness in Pathology Foundation Models},
   author  = {Yang, Timing and Han, Wenchao and Keser, Reyhan Kevser and Zhao, Xiaoxian and Xiong, Sen and Yuille, Alan and Gruver, Aaron M. and Hsi, Eric D. and Wang, Feng and Seheult, Jansen},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
-  year    = {2026}
+  journal = {arXiv preprint arXiv:2612.19635},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.19635}
 }
 ```
